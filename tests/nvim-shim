@@ -1,0 +1,7 @@
+#!/bin/sh
+# Shim to use Neovim as a Lua interpreter for busted tests
+nvim --clean \
+  -c "set runtimepath+=" \
+  -c "lua package.path=\"$HOME/.luarocks/share/lua/5.1/?.lua;$HOME/.luarocks/share/lua/5.1/?/init.lua;lua/?.lua;lua/?/init.lua;\"..package.path" \
+  -l "$@"
+exit $?

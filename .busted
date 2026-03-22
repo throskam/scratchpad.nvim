@@ -1,0 +1,7 @@
+return {
+  _all = {
+    lua = "./tests/nvim-shim",
+    ROOT = { "tests" },
+    pattern = "_spec",
+  },
+}
