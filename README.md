@@ -1,5 +1,7 @@
 # scratchpad.nvim
 
+> **Archived**: Superseded by [snag.nvim](https://github.com/throskam/snag.nvim).
+
 A Neovim plugin for writing notes and sending them to external applications (e.g. coding agents).
 
 > **Disclaimer**: This plugin is developed for personal use and is tailored to my specific workflow. Use it at your own risk. Features, API, and behavior may change without notice.
